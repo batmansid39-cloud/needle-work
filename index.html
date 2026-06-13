@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Needle Work - Stitching Classes</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#fff5f8;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,#ff4f87,#ff7eb3);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:3rem;
+}
+
+header p{
+margin-top:10px;
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#ff4f87;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+section{
+padding:50px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:25px;
+margin:20px 0;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+h2{
+color:#ff4f87;
+margin-bottom:15px;
+}
+
+.pricing{
+display:flex;
+flex-wrap:wrap;
+gap:20px;
+}
+
+.plan{
+flex:1;
+min-width:250px;
+background:white;
+padding:25px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,0.08);
+text-align:center;
+}
+
+.price{
+font-size:2rem;
+font-weight:bold;
+color:#ff4f87;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.photo{
+height:180px;
+background:#ffd6e5;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:1.2rem;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:1px solid #ddd;
+border-radius:10px;
+}
+
+button{
+padding:12px;
+background:#ff4f87;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+.review{
+background:#fff;
+padding:15px;
+border-left:5px solid #ff4f87;
+margin-top:10px;
+border-radius:10px;
+}
+
+footer{
+background:#ff4f87;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Needle Work</h1>
+<p>Professional Stitching & Tailoring Classes</p>
+<a href="#admission" class="btn">Join Now</a>
+</header>
+
+<section>
+<div class="card">
+<h2>About Teacher</h2>
+<p>
+Learn stitching from <b>Chunachun Devi</b>.
+From basic machine handling to advanced tailoring,
+everything is taught step-by-step.
+</p>
+</div>
+</section>
+
+<section>
+<h2>Course Plans</h2>
+
+<div class="pricing">
+
+<div class="plan">
+<h3>Monthly Plan</h3>
+<p class="price">₹1000</p>
+<p>Per Month</p>
+</div>
+
+<div class="plan">
+<h3>Complete Course</h3>
+<p class="price">₹5000</p>
+<p>6 Months (Basic to Advanced)</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>What You'll Learn</h2>
+
+<div class="card">
+<ul>
+<li>Basic Stitching</li>
+<li>Suit Stitching</li>
+<li>Blouse Cutting</li>
+<li>Measurements</li>
+<li>Machine Handling</li>
+<li>Advanced Tailoring</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Student Reviews</h2>
+
+<div class="review">
+⭐⭐⭐⭐⭐ "Bahut achha sikhaya gaya."
+</div>
+
+<div class="review">
+⭐⭐⭐⭐⭐ "Basic se advanced tak sab samajh aaya."
+</div>
+
+</section>
+
+<section>
+<h2>Gallery</h2>
+
+<div class="gallery">
+<div class="photo">Dress Sample</div>
+<div class="photo">Blouse Design</div>
+<div class="photo">Training Class</div>
+<div class="photo">Student Work</div>
+</div>
+</section>
+
+<section id="admission">
+<h2>Admission Form</h2>
+
+<form>
+<input type="text" placeholder="Student Name">
+<input type="number" placeholder="Age">
+<input type="tel" placeholder="Mobile Number">
+<textarea placeholder="Why do you want to learn stitching?"></textarea>
+<button type="submit">Submit Admission</button>
+</form>
+</section>
+
+<section>
+<div class="card">
+<h2>Contact</h2>
+<p>📍 gali no. 13 govind puri delhi 110019 </p>
+<p>📞 6200637946 </p>
+<p>💬 WhatsApp Available</p>
+</div>
+</section>
+
+<footer>
+© 2026 Needle Work | Stitching Classes by Chunachun Devi
+</footer>
+
+</body>
+</html>
